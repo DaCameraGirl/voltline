@@ -1,0 +1,22 @@
+Voltline API — Proprietary, Source-Available License
+Copyright 2026 Angela Hudson (DaCameraGirl). All rights reserved.
+
+This directory (apps/api) and its contents are made available for reference,
+audit, self-hosting for personal/non-commercial evaluation, and contribution.
+
+You MAY:
+  - Read, study, and audit this source.
+  - Run it locally for personal evaluation and development.
+  - Submit contributions back to the project.
+
+You MAY NOT, without a separate written commercial license from the copyright
+holder:
+  - Operate this software, in whole or in part, as a hosted or managed service
+    offered to third parties.
+  - Sell, sublicense, or commercially redistribute this software or a derivative.
+
+The free, openly licensed parts of Voltline (the simulation engine and editor)
+live under packages/ and are governed by the Apache-2.0 LICENSE at the repo
+root. This proprietary license applies ONLY to apps/api.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

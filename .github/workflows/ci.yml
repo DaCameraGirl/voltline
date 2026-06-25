@@ -1,0 +1,78 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch: {}
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: lint · typecheck · build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Enable corepack (pnpm)
+        run: corepack enable
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: pnpm
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Build
+        run: pnpm build
+
+      - name: Test
+        run: pnpm test
+
+  # The Emscripten/WASM build of ngspice is heavy and its inputs (the pinned
+  # vendor/ngspice submodule + build scripts) change rarely. It is also NOT
+  # implemented yet (build-wasm.sh exits non-zero on purpose), so it runs only
+  # on manual dispatch — keeping normal PR/push CI honestly green until the
+  # Ngspice integration begins, at which point this becomes a real gate.
+  engine-wasm:
+    name: build ngspice → wasm
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Enable corepack (pnpm)
+        run: corepack enable
+
+      - name: Cache emsdk
+        uses: actions/cache@v4
+        with:
+          path: ~/.emsdk
+          key: emsdk-${{ hashFiles('packages/engine/build/**') }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: pnpm
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Build WASM
+        run: pnpm build:engine-wasm

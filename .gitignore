@@ -7,6 +7,12 @@ dist/
 build/out/
 *.tsbuildinfo
 
+# tsc-emitted siblings of config files (vite.config.ts is bundled by Vite, not tsc)
+*.config.js
+*.config.d.ts
+*.config.d.ts.map
+*.config.js.map
+
 # WASM build artifacts (generated from vendor/ngspice via Emscripten)
 packages/engine/src/wasm/
 *.wasm

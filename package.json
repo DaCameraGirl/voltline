@@ -1,0 +1,29 @@
+{
+  "name": "voltline",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Browser SPICE you can share with a link. Ngspice-powered circuit simulation that runs in the tab; cloud layer for save, history, and team libraries.",
+  "license": "Apache-2.0",
+  "author": "Angela Hudson (DaCameraGirl)",
+  "type": "module",
+  "packageManager": "pnpm@9.7.0",
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "scripts": {
+    "build": "pnpm -r --if-present build",
+    "typecheck": "tsc --build",
+    "lint": "eslint . --ext .ts,.tsx",
+    "test": "pnpm -r --if-present test",
+    "build:engine-wasm": "pnpm --filter @voltline/engine build:wasm",
+    "dev:web": "pnpm --filter @voltline/web dev",
+    "dev:api": "pnpm --filter @voltline/api dev"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "typescript": "^5.4.0"
+  }
+}

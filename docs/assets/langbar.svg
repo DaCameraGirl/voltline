@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="48" viewBox="0 0 1200 48" role="img" aria-label="Languages">
+  <rect width="1200" height="48" fill="#0a0f15"/>
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="14" text-anchor="middle">
+    <!-- active: English -->
+    <rect x="4"    y="8" width="112" height="32" rx="16" fill="#ffb000"/>
+    <text x="60"   y="29" fill="#0a0f15" font-weight="700">🇺🇸 English</text>
+
+    <rect x="124"  y="8" width="112" height="32" rx="16" fill="#131a26"/>
+    <text x="180"  y="29" fill="#34465c">🇪🇸 Español</text>
+
+    <rect x="244"  y="8" width="112" height="32" rx="16" fill="#132033"/>
+    <text x="300"  y="29" fill="#34465c">🇫🇷 Français</text>
+
+    <rect x="364"  y="8" width="112" height="32" rx="16" fill="#131a26"/>
+    <text x="420"  y="29" fill="#34465c">🇩🇪 Deutsch</text>
+
+    <rect x="484"  y="8" width="112" height="32" rx="16" fill="#132033"/>
+    <text x="540"  y="29" fill="#34465c">🇧🇷 Português</text>
+
+    <rect x="604"  y="8" width="112" height="32" rx="16" fill="#131a26"/>
+    <text x="660"  y="29" fill="#34465c">🇨🇳 中文</text>
+
+    <rect x="724"  y="8" width="112" height="32" rx="16" fill="#132033"/>
+    <text x="780"  y="29" fill="#34465c">🇯🇵 日本語</text>
+
+    <rect x="844"  y="8" width="112" height="32" rx="16" fill="#131a26"/>
+    <text x="900"  y="29" fill="#34465c">🇰🇷 한국어</text>
+
+    <rect x="964"  y="8" width="112" height="32" rx="16" fill="#132033"/>
+    <text x="1020" y="29" fill="#34465c">🇮🇹 Italiano</text>
+
+    <rect x="1084" y="8" width="112" height="32" rx="16" fill="#131a26"/>
+    <text x="1140" y="29" fill="#34465c">🇸🇦 العربية</text>
+  </g>
+</svg>
