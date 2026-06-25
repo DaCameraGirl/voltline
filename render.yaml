@@ -1,0 +1,40 @@
+# Single-origin deploy for Voltline.
+#
+# The free editor (apps/web) is a static bundle that can also be served from
+# GitHub Pages. The paid layer (apps/api) is a Fastify service backed by
+# Postgres. Serving both from one Render service keeps cookies/auth same-origin
+# and avoids CORS. The static site is published as a route off the API origin.
+#
+# Provision: connect this repo in the Render dashboard ("Blueprint"), then set
+# the secret env vars marked sync:false below.
+
+databases:
+  - name: voltline-db
+    plan: free
+    databaseName: voltline
+    user: voltline
+
+services:
+  - type: web
+    name: voltline
+    runtime: node
+    plan: free
+    region: oregon
+    branch: main
+    buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm build
+    startCommand: pnpm --filter @voltline/api start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: voltline-db
+          property: connectionString
+      # Secrets — set these in the Render dashboard, do not commit them.
+      - key: SESSION_SECRET
+        sync: false
+      - key: PUBLIC_WEB_URL
+        sync: false
