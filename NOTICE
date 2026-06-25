@@ -1,0 +1,13 @@
+Voltline
+Copyright 2026 Angela Hudson (DaCameraGirl)
+
+This product bundles Ngspice (http://ngspice.sourceforge.net/), which is
+distributed under a mix of the BSD and GPL licenses. Ngspice source is vendored
+as a git submodule under packages/engine/vendor/ngspice and its license applies
+to that component. See that directory for details.
+
+The packages/engine and packages/editor workspaces are licensed under Apache-2.0
+(see LICENSE at the repository root).
+
+The apps/api workspace is source-available under a separate proprietary license
+(see apps/api/LICENSE) and is NOT licensed for commercial hosting.

@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+.pnp.*
+
+# build output
+dist/
+build/out/
+*.tsbuildinfo
+
+# WASM build artifacts (generated from vendor/ngspice via Emscripten)
+packages/engine/src/wasm/
+*.wasm
+*.wasm.map
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+npm-debug.log*
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# test / coverage
+coverage/
