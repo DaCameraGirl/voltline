@@ -35,7 +35,7 @@
 <img src="docs/assets/divider.svg" width="100%" alt="" />
 
 <p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=What%20this%20is%20(and%20isn't)&fontSize=22&fontColor=e6edf3" width="720" alt="What this is (and isn't)" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,100:12102a&height=50&section=header&text=What%20this%20is%20(and%20isn't)&fontSize=22&fontColor=e6edf3&animation=twinkling" width="720" alt="What this is (and isn't)" /></p>
 
 
 **Voltline is a production scaffold for a browser-based SPICE simulation SaaS.** The idea: circuit simulation that runs *client-side* in WebAssembly so it's instant and costs nothing per run, with a cloud layer you pay for — save, version history, shareable links, and team component libraries.
@@ -50,7 +50,7 @@ If you're evaluating this: treat the simulator as **planned**, the architecture 
 <img src="docs/assets/divider.svg" width="100%" alt="" />
 
 <p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Why%20Ngspice%2C%20and%20why%20client-side&fontSize=22&fontColor=e6edf3" width="720" alt="Why Ngspice, and why client-side" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,100:12102a&height=50&section=header&text=Why%20Ngspice%2C%20and%20why%20client-side&fontSize=22&fontColor=e6edf3&animation=twinkling" width="720" alt="Why Ngspice, and why client-side" /></p>
 
 
 | Decision | Reason |
@@ -64,7 +64,7 @@ If you're evaluating this: treat the simulator as **planned**, the architecture 
 <img src="docs/assets/divider.svg" width="100%" alt="" />
 
 <p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Repo%20vs.%20live&fontSize=22&fontColor=e6edf3" width="720" alt="Repo vs. live" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,100:12102a&height=50&section=header&text=Repo%20vs.%20live&fontSize=22&fontColor=e6edf3&animation=twinkling" width="720" alt="Repo vs. live" /></p>
 
 
 | Surface | Where | Status |
@@ -76,7 +76,7 @@ If you're evaluating this: treat the simulator as **planned**, the architecture 
 <img src="docs/assets/divider.svg" width="100%" alt="" />
 
 <p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Monorepo%20layout&fontSize=22&fontColor=e6edf3" width="720" alt="Monorepo layout" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,100:12102a&height=50&section=header&text=Monorepo%20layout&fontSize=22&fontColor=e6edf3&animation=twinkling" width="720" alt="Monorepo layout" /></p>
 
 
 ```
@@ -98,7 +98,7 @@ voltline/
 <img src="docs/assets/divider.svg" width="100%" alt="" />
 
 <p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Getting%20started&fontSize=22&fontColor=e6edf3" width="720" alt="Getting started" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,100:12102a&height=50&section=header&text=Getting%20started&fontSize=22&fontColor=e6edf3&animation=twinkling" width="720" alt="Getting started" /></p>
 
 
 ```bash
@@ -114,7 +114,7 @@ The editor loads and renders an **empty canvas** with its panels — that's inte
 <img src="docs/assets/divider.svg" width="100%" alt="" />
 
 <p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=The%20road%20from%20scaffold%20to%20product&fontSize=22&fontColor=e6edf3" width="720" alt="The road from scaffold to product" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,100:12102a&height=50&section=header&text=The%20road%20from%20scaffold%20to%20product&fontSize=22&fontColor=e6edf3&animation=twinkling" width="720" alt="The road from scaffold to product" /></p>
 
 
 The seams are already in the code; this is the order they get filled:
@@ -129,7 +129,7 @@ The seams are already in the code; this is the order they get filled:
 <img src="docs/assets/divider.svg" width="100%" alt="" />
 
 <p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Licensing&fontSize=22&fontColor=e6edf3" width="720" alt="Licensing" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,100:12102a&height=50&section=header&text=Licensing&fontSize=22&fontColor=e6edf3&animation=twinkling" width="720" alt="Licensing" /></p>
 
 
 - `packages/**` and the repository root: **Apache-2.0** (`LICENSE`).
