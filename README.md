@@ -1,21 +1,42 @@
 <p align="center">
-  <img src="docs/assets/hero.svg" alt="Voltline" width="100%" />
+  <img src="docs/readme-banner.svg" alt="Voltline — Browser SPICE you can share with a link — Ngspice-WASM circuit simulation in the tab." width="720" />
 </p>
 
 <p align="center">
-  <img src="docs/assets/langbar.svg" alt="Languages" width="100%" />
+  <strong>Browser SPICE you can share with a link — Ngspice-WASM circuit simulation in the tab.</strong>
 </p>
 
 <p align="center">
-  <a href="../../actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-pnpm%20·%20lint%20·%20typecheck%20·%20build-1c2c3d?style=flat-square" alt="CI" /></a>
-  <img src="https://img.shields.io/badge/status-production%20scaffold-ffb000?style=flat-square" alt="status" />
-  <img src="https://img.shields.io/badge/engine-Ngspice%20WASM%20(planned)-132033?style=flat-square" alt="engine" />
-  <img src="https://img.shields.io/badge/license-Apache--2.0%20+%20proprietary%20api-1c2c3d?style=flat-square" alt="license" />
+  <a href="https://github.com/DaCameraGirl/voltline"><img src="https://img.shields.io/badge/Code-GitHub-58a6ff?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/simulation-browser-ffb800?style=flat-square" alt="simulation-browser" />
+  <img src="https://img.shields.io/badge/stack-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="stack-TypeScript" />
+</p>
+
+### Languages
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-95%25-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/HTML-2%25-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+</p>
+
+### Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Ngspice-WASM-ffb800?style=flat-square" alt="Ngspice-WASM" />
+  <img src="https://img.shields.io/badge/Shareable-links-58a6ff?style=flat-square" alt="Shareable-links" />
+</p>
+
+<p align="center">
+  Built by <strong>Angela Hudson</strong> · <a href="https://github.com/DaCameraGirl">DaCameraGirl</a>
+</p>
 <img src="docs/assets/divider.svg" width="100%" alt="" />
 
-## What this is (and isn't)
+<p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=What%20this%20is%20(and%20isn't)&fontSize=22&fontColor=e6edf3" width="720" alt="What this is (and isn't)" /></p>
+
 
 **Voltline is a production scaffold for a browser-based SPICE simulation SaaS.** The idea: circuit simulation that runs *client-side* in WebAssembly so it's instant and costs nothing per run, with a cloud layer you pay for — save, version history, shareable links, and team component libraries.
 
@@ -28,7 +49,9 @@ If you're evaluating this: treat the simulator as **planned**, the architecture 
 
 <img src="docs/assets/divider.svg" width="100%" alt="" />
 
-## Why Ngspice, and why client-side
+<p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Why%20Ngspice%2C%20and%20why%20client-side&fontSize=22&fontColor=e6edf3" width="720" alt="Why Ngspice, and why client-side" /></p>
+
 
 | Decision | Reason |
 |----------|--------|
@@ -40,7 +63,9 @@ If you're evaluating this: treat the simulator as **planned**, the architecture 
 
 <img src="docs/assets/divider.svg" width="100%" alt="" />
 
-## Repo vs. live
+<p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Repo%20vs.%20live&fontSize=22&fontColor=e6edf3" width="720" alt="Repo vs. live" /></p>
+
 
 | Surface | Where | Status |
 |---------|-------|--------|
@@ -50,7 +75,9 @@ If you're evaluating this: treat the simulator as **planned**, the architecture 
 
 <img src="docs/assets/divider.svg" width="100%" alt="" />
 
-## Monorepo layout
+<p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Monorepo%20layout&fontSize=22&fontColor=e6edf3" width="720" alt="Monorepo layout" /></p>
+
 
 ```
 voltline/
@@ -70,7 +97,9 @@ voltline/
 
 <img src="docs/assets/divider.svg" width="100%" alt="" />
 
-## Getting started
+<p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Getting%20started&fontSize=22&fontColor=e6edf3" width="720" alt="Getting started" /></p>
+
 
 ```bash
 corepack enable          # provides pnpm
@@ -84,7 +113,9 @@ The editor loads and renders an **empty canvas** with its panels — that's inte
 
 <img src="docs/assets/divider.svg" width="100%" alt="" />
 
-## The road from scaffold to product
+<p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=The%20road%20from%20scaffold%20to%20product&fontSize=22&fontColor=e6edf3" width="720" alt="The road from scaffold to product" /></p>
+
 
 The seams are already in the code; this is the order they get filled:
 
@@ -97,7 +128,9 @@ The seams are already in the code; this is the order they get filled:
 
 <img src="docs/assets/divider.svg" width="100%" alt="" />
 
-## Licensing
+<p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Licensing&fontSize=22&fontColor=e6edf3" width="720" alt="Licensing" /></p>
+
 
 - `packages/**` and the repository root: **Apache-2.0** (`LICENSE`).
 - `apps/api/**`: **proprietary, source-available** (`apps/api/LICENSE`) — readable and self-hostable for evaluation, **not** licensed to run as a commercial service.
